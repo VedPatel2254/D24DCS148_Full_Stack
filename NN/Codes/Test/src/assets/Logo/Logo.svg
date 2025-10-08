@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 832.22 689.34">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #ed2024;
+      }
+
+      .cls-1, .cls-2 {
+        font-family: GalpoRegular, Galpo;
+        font-size: 628.39px;
+      }
+
+      .cls-2 {
+        fill: #231f20;
+      }
+    </style>
+  </defs>
+  <g id="L">
+    <text class="cls-2" transform="translate(0 534.13)"><tspan x="0" y="0">L</tspan></text>
+  </g>
+  <g id="T">
+    <text class="cls-2" transform="translate(477.18 534.13)"><tspan x="0" y="0">T</tspan></text>
+  </g>
+  <g id="X">
+    <text class="cls-1" transform="translate(219.84 534.13)"><tspan x="0" y="0">X</tspan></text>
+  </g>
+</svg>
